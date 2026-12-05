@@ -20,6 +20,7 @@ Space
 Climate
 - [Climate Jobs List](https://www.climatejobslist.com) and their [X account](https://x.com/ClimateJobList)
 - [Climatebase](https://climatebase.org/jobs?l=&q=&p=0)
+- [Green Jobs HQ](https://greenjobshq.com/): 10,800+ daily-verified climate, clean-energy, and environmental science jobs across 88 countries (pulled directly from company career pages, no login required).
 
 AI
 - [Foorilla](https://foorilla.com/) (formerly ai-jobs) has many EO companies, too
