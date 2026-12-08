@@ -20,6 +20,7 @@ Space
 Climate
 - [Climate Jobs List](https://www.climatejobslist.com) and their [X account](https://x.com/ClimateJobList)
 - [Climatebase](https://climatebase.org/jobs?l=&q=&p=0)
+- [Flyway](https://theflyway.work/): remote, part-time & contract jobs in climate, ESG, geospatial/environmental research & impact, with visa-friendly and career-change categories (totally free).
 
 AI
 - [Foorilla](https://foorilla.com/) (formerly ai-jobs) has many EO companies, too
