@@ -40,6 +40,7 @@ Country overviews
 
 ## Before you apply
 
+- [CareerBoom](https://careerboom.ai): AI career agent that searches jobs, tailors ATS resumes and cover letters, and applies with your approval.
 - Listen to the [MapScaping podcast](https://mapscaping.com/), which has many relevant episodes. 
     - Learn more about [getting hired](https://mapscaping.com/podcast/hiring-and-being-hired-for-geospatial-jobs/) and [getting where you want to go in your geospatial carreer](https://mapscaping.com/podcast/getting-where-you-want-to-go-in-your-geospatial-career/).
     - [Be visible](https://mapscaping.com/podcast/being-visible-in-the-geospatial-community/) and build your [personal brand](https://mapscaping.com/podcast/building-a-personal-brand-in-the-geospatial-industry/).
